@@ -767,7 +767,7 @@
             • تعداد سوالات: <strong>۲۰ سوال تصادفی</strong>.<br>
             • زمان هر سوال: دقیقاً <strong>۱ دقیقه (۶۰ ثانیه)</strong>. <br>
             • تعداد مجاز شرکت در آزمون: <strong> حداکثر ۲ بار</strong>.<br>
-            • در پایان آزمون هنگام زدن ارسال نتایج صبر کنید تا <strong>علامت سبز رنگ</strong> را مشاهده کنید.<br>
+            • در پایان آزمون هنگام زدن ارسال نتایج صبر کنید تا عبارت سبز رنگ <strong> نتایج آزمون با موفقیت ارسال و ثبت شد</strong> را مشاهده کنید.<br>
             • کد دانش آموزی اختصاصی <strong> همان کد ملی</strong> است.<br>
         </div>
 
@@ -856,7 +856,7 @@
         </div>
 
         <div id="sync-status" class="sync-status sync-loading">
-            ⏳ در حال ارسال نتایج به گوگل شیت...
+            ⏳ در حال ارسال نتایج ...
         </div>
 
         <div class="stats-grid">
@@ -883,7 +883,7 @@
 <script>
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz9jyXu8yoUMcoClURZRCPl4HA9Dx8S9GJtfoBozLX03AiwnITcqsmVLR9DnT1XHwvS/exec";
     // بازه فعال بودن آزمون: امروز 25 آذر ۱۴۰۵ از ساعت 20:00 تا فردا ساعت 20 (به وقت ایران)
-    const EXAM_START_ISO = "2026-12-16T07:00:00+03:30";
+    const EXAM_START_ISO = "2026-12-16T20:00:00+03:30";
     const EXAM_END_ISO   = "2026-12-17T20:00:00+03:30";
     const EXAM_SESSION_KEY = "active_exam_session_7th_payam_d6_v1";
     const MAX_ATTEMPTS = 2;
@@ -2547,7 +2547,7 @@ const authorizedStudents = {
         })
         .then(() => {
             statusEl.className = 'sync-status sync-success';
-            statusEl.textContent = '✅ نتایج آزمون با موفقیت به گوگل شیت ارسال و ثبت شد.';
+            statusEl.textContent = '✅ نتایج آزمون با موفقیت ارسال و ثبت شد.';
         })
         .catch(() => {
             statusEl.className = 'sync-status sync-error';
